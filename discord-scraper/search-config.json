@@ -1,0 +1,132 @@
+{
+  "resultsPerQuery": 10,
+  "delayBetweenRequestsMs": 2500,
+  "backoffDelayMs": 6000,
+  "maxVerificationFails": 1,
+  "maxZeroExtractRuns": 2,
+  "seedLinks": [
+    {
+      "category": "chat",
+      "url": "https://discordservers.com/"
+    },
+    {
+      "category": "gaming",
+      "url": "https://discordservers.com/tag/gaming"
+    },
+    {
+      "category": "india",
+      "url": "https://discordservers.com/tag/india"
+    }
+  ],
+  "allowedDomains": [
+    "discordservers.com",
+    "top.gg",
+    "discord.me"
+  ],
+  "blockedPathSegments": [
+    "/blog",
+    "/blogs",
+    "/article",
+    "/news",
+    "/tag",
+    "/tags",
+    "/about",
+    "/privacy",
+    "/terms",
+    "/guidelines",
+    "/login",
+    "/register",
+    "/search",
+    "/submit",
+    "/add"
+  ],
+  "blockedKeywords": [
+    "nsfw",
+    "porn",
+    "hentai",
+    "gore",
+    "18+",
+    "onlyfans"
+  ],
+  "categoryMap": {
+    "india": "india.json",
+    "indian": "india.json",
+    "gaming": "gaming.json",
+    "games": "gaming.json",
+    "minecraft": "gaming.json",
+    "roblox": "gaming.json",
+    "valorant": "gaming.json",
+    "fortnite": "gaming.json",
+    "genshin-impact": "gaming.json",
+    "anime": "anime-pop.json",
+    "manga": "anime-pop.json",
+    "otaku": "anime-pop.json",
+    "movies": "anime-pop.json",
+    "kpop": "anime-pop.json",
+    "community": "social-chill.json",
+    "social": "social-chill.json",
+    "chill": "social-chill.json",
+    "hangout": "social-chill.json",
+    "friends": "social-chill.json",
+    "chat": "social-chill.json",
+    "vc": "social-chill.json",
+    "friendly": "social-chill.json",
+    "music": "creative-media.json",
+    "art": "creative-media.json",
+    "programming": "creative-media.json",
+    "development": "creative-media.json",
+    "design": "creative-media.json",
+    "giveaways": "rewards-utility.json",
+    "nitro": "rewards-utility.json",
+    "events": "rewards-utility.json",
+    "crypto": "rewards-utility.json"
+  },
+  "searchTargets": [
+    {
+      "category": "india",
+      "queries": [
+        "site:discordservers.com/server india discord",
+        "site:top.gg/servers india discord",
+        "site:discord.me/server india"
+      ]
+    },
+    {
+      "category": "gaming",
+      "queries": [
+        "site:discordservers.com/server gaming discord",
+        "site:top.gg/servers gaming discord",
+        "site:discord.me/server gaming"
+      ]
+    },
+    {
+      "category": "chill",
+      "queries": [
+        "site:discordservers.com/server chill chat discord",
+        "site:top.gg/servers chill hangout discord",
+        "site:discord.me/server chill chat"
+      ]
+    },
+    {
+      "category": "anime",
+      "queries": [
+        "site:discordservers.com/server anime discord",
+        "site:top.gg/servers anime discord",
+        "site:discord.me/server anime"
+      ]
+    },
+    {
+      "category": "programming",
+      "queries": [
+        "site:discordservers.com/server programming coding discord",
+        "site:top.gg/servers programming developer discord"
+      ]
+    },
+    {
+      "category": "giveaways",
+      "queries": [
+        "site:discordservers.com/server giveaways discord",
+        "site:top.gg/servers giveaways discord"
+      ]
+    }
+  ]
+}
