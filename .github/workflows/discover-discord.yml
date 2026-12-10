@@ -1,0 +1,47 @@
+name: Discover & Organize Discord Servers
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+    inputs:
+      results_per_query:
+        description: "Number of search results per query (1-10)"
+        required: false
+        default: "10"
+
+permissions:
+  contents: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run targeted search discovery & organizer
+        env:
+          SEARCH_PROVIDER: ${{ vars.SEARCH_PROVIDER || 'auto' }}
+          SEARCH_API_KEY: ${{ secrets.SEARCH_API_KEY }}
+          GOOGLE_CSE_CX: ${{ vars.GOOGLE_CSE_CX }}
+          RESULTS_PER_QUERY: ${{ github.event.inputs.results_per_query || '10' }}
+        run: node discord-scraper/discover-and-organize.mjs
+
+      - name: Commit updated data and state files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add discord-scraper/output discord-scraper/state
+          if git diff --staged --quiet; then
+            echo "No new servers to commit."
+          else
+            git commit -m "chore: update discovered Discord servers"
+            git push
+          fi
+          
