@@ -1,0 +1,56 @@
+{
+  "chat:all": {
+    "category": "chat",
+    "dropdownLabel": "All",
+    "lastPageProcessed": 30,
+    "nextPage": 31,
+    "maxPagesCap": 250,
+    "completedCycles": 0,
+    "updatedAt": "2026-12-18T04:37:14.722Z"
+  },
+  "gaming:gaming": {
+    "category": "gaming",
+    "dropdownLabel": "Gaming",
+    "lastPageProcessed": 30,
+    "nextPage": 31,
+    "maxPagesCap": 250,
+    "completedCycles": 0,
+    "updatedAt": "2026-12-18T04:40:07.382Z"
+  },
+  "music:music": {
+    "category": "music",
+    "dropdownLabel": "Music",
+    "lastPageProcessed": 30,
+    "nextPage": 31,
+    "maxPagesCap": 250,
+    "completedCycles": 0,
+    "updatedAt": "2026-12-18T04:42:59.763Z"
+  },
+  "education:education": {
+    "category": "education",
+    "dropdownLabel": "Education",
+    "lastPageProcessed": 30,
+    "nextPage": 31,
+    "maxPagesCap": 250,
+    "completedCycles": 0,
+    "updatedAt": "2026-12-18T04:45:52.184Z"
+  },
+  "science-tech:science & tech": {
+    "category": "science-tech",
+    "dropdownLabel": "Science & Tech",
+    "lastPageProcessed": 30,
+    "nextPage": 31,
+    "maxPagesCap": 250,
+    "completedCycles": 0,
+    "updatedAt": "2026-12-18T04:48:44.695Z"
+  },
+  "entertainment:entertainment": {
+    "category": "entertainment",
+    "dropdownLabel": "Entertainment",
+    "lastPageProcessed": 30,
+    "nextPage": 31,
+    "maxPagesCap": 250,
+    "completedCycles": 0,
+    "updatedAt": "2026-12-18T04:51:37.338Z"
+  }
+}
