@@ -2,55 +2,55 @@
   "chat:all": {
     "category": "chat",
     "dropdownLabel": "All",
-    "lastPageProcessed": 30,
-    "nextPage": 31,
+    "lastPageProcessed": 250,
+    "nextPage": 1,
     "maxPagesCap": 250,
-    "completedCycles": 0,
-    "updatedAt": "2026-12-18T04:37:14.722Z"
+    "completedCycles": 1,
+    "updatedAt": "2026-12-18T07:34:45.784Z"
   },
   "gaming:gaming": {
     "category": "gaming",
     "dropdownLabel": "Gaming",
-    "lastPageProcessed": 30,
-    "nextPage": 31,
+    "lastPageProcessed": 250,
+    "nextPage": 1,
     "maxPagesCap": 250,
-    "completedCycles": 0,
-    "updatedAt": "2026-12-18T04:40:07.382Z"
+    "completedCycles": 1,
+    "updatedAt": "2026-12-18T07:53:15.569Z"
   },
   "music:music": {
     "category": "music",
     "dropdownLabel": "Music",
-    "lastPageProcessed": 30,
-    "nextPage": 31,
+    "lastPageProcessed": 250,
+    "nextPage": 1,
     "maxPagesCap": 250,
-    "completedCycles": 0,
-    "updatedAt": "2026-12-18T04:42:59.763Z"
+    "completedCycles": 1,
+    "updatedAt": "2026-12-18T08:11:44.309Z"
   },
   "education:education": {
     "category": "education",
     "dropdownLabel": "Education",
-    "lastPageProcessed": 30,
-    "nextPage": 31,
+    "lastPageProcessed": 250,
+    "nextPage": 1,
     "maxPagesCap": 250,
-    "completedCycles": 0,
-    "updatedAt": "2026-12-18T04:45:52.184Z"
+    "completedCycles": 1,
+    "updatedAt": "2026-12-18T08:30:13.398Z"
   },
   "science-tech:science & tech": {
     "category": "science-tech",
     "dropdownLabel": "Science & Tech",
-    "lastPageProcessed": 30,
-    "nextPage": 31,
+    "lastPageProcessed": 250,
+    "nextPage": 1,
     "maxPagesCap": 250,
-    "completedCycles": 0,
-    "updatedAt": "2026-12-18T04:48:44.695Z"
+    "completedCycles": 1,
+    "updatedAt": "2026-12-18T08:48:42.403Z"
   },
   "entertainment:entertainment": {
     "category": "entertainment",
     "dropdownLabel": "Entertainment",
-    "lastPageProcessed": 30,
-    "nextPage": 31,
+    "lastPageProcessed": 250,
+    "nextPage": 1,
     "maxPagesCap": 250,
-    "completedCycles": 0,
-    "updatedAt": "2026-12-18T04:51:37.338Z"
+    "completedCycles": 1,
+    "updatedAt": "2026-12-18T09:07:11.044Z"
   }
 }
