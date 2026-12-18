@@ -1,0 +1,68 @@
+{
+  "maxPagesPerTarget": 250,
+  "pagesPerRun": 30,
+  "delayMs": 2000,
+  "maxConsecutiveEmptyPages": 3,
+  "blockedKeywords": [
+    "nsfw",
+    "porn",
+    "hentai",
+    "gore",
+    "18+"
+  ],
+  "categoryMap": {
+    "india": "india.json",
+    "indian": "india.json",
+    "gaming": "gaming.json",
+    "games": "gaming.json",
+    "entertainment": "anime-pop.json",
+    "anime": "anime-pop.json",
+    "manga": "anime-pop.json",
+    "movies": "anime-pop.json",
+    "music": "creative-media.json",
+    "art": "creative-media.json",
+    "science-tech": "creative-media.json",
+    "education": "creative-media.json",
+    "programming": "creative-media.json",
+    "community": "social-chill.json",
+    "social": "social-chill.json",
+    "chill": "social-chill.json",
+    "chat": "social-chill.json",
+    "hangout": "social-chill.json",
+    "giveaways": "rewards-utility.json",
+    "nitro": "rewards-utility.json",
+    "events": "rewards-utility.json"
+  },
+  "targets": [
+    {
+      "category": "chat",
+      "url": "https://discord.com/servers",
+      "dropdownLabel": "All"
+    },
+    {
+      "category": "gaming",
+      "url": "https://discord.com/servers",
+      "dropdownLabel": "Gaming"
+    },
+    {
+      "category": "music",
+      "url": "https://discord.com/servers",
+      "dropdownLabel": "Music"
+    },
+    {
+      "category": "education",
+      "url": "https://discord.com/servers",
+      "dropdownLabel": "Education"
+    },
+    {
+      "category": "science-tech",
+      "url": "https://discord.com/servers",
+      "dropdownLabel": "Science & Tech"
+    },
+    {
+      "category": "entertainment",
+      "url": "https://discord.com/servers",
+      "dropdownLabel": "Entertainment"
+    }
+  ]
+}
