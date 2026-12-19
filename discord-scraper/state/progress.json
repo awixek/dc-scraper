@@ -2,55 +2,55 @@
   "chat:all": {
     "category": "chat",
     "dropdownLabel": "All",
-    "lastPageProcessed": 250,
-    "nextPage": 1,
+    "lastPageProcessed": 30,
+    "nextPage": 31,
     "maxPagesCap": 250,
     "completedCycles": 1,
-    "updatedAt": "2026-12-18T07:34:45.784Z"
+    "updatedAt": "2026-12-19T11:06:18.794Z"
   },
   "gaming:gaming": {
     "category": "gaming",
     "dropdownLabel": "Gaming",
-    "lastPageProcessed": 250,
-    "nextPage": 1,
+    "lastPageProcessed": 30,
+    "nextPage": 31,
     "maxPagesCap": 250,
     "completedCycles": 1,
-    "updatedAt": "2026-12-18T07:53:15.569Z"
+    "updatedAt": "2026-12-19T11:09:11.269Z"
   },
   "music:music": {
     "category": "music",
     "dropdownLabel": "Music",
-    "lastPageProcessed": 250,
-    "nextPage": 1,
+    "lastPageProcessed": 30,
+    "nextPage": 31,
     "maxPagesCap": 250,
     "completedCycles": 1,
-    "updatedAt": "2026-12-18T08:11:44.309Z"
+    "updatedAt": "2026-12-19T11:12:03.844Z"
   },
   "education:education": {
     "category": "education",
     "dropdownLabel": "Education",
-    "lastPageProcessed": 250,
-    "nextPage": 1,
+    "lastPageProcessed": 30,
+    "nextPage": 31,
     "maxPagesCap": 250,
     "completedCycles": 1,
-    "updatedAt": "2026-12-18T08:30:13.398Z"
+    "updatedAt": "2026-12-19T11:14:56.438Z"
   },
   "science-tech:science & tech": {
     "category": "science-tech",
     "dropdownLabel": "Science & Tech",
-    "lastPageProcessed": 250,
-    "nextPage": 1,
+    "lastPageProcessed": 30,
+    "nextPage": 31,
     "maxPagesCap": 250,
     "completedCycles": 1,
-    "updatedAt": "2026-12-18T08:48:42.403Z"
+    "updatedAt": "2026-12-19T11:17:48.899Z"
   },
   "entertainment:entertainment": {
     "category": "entertainment",
     "dropdownLabel": "Entertainment",
-    "lastPageProcessed": 250,
-    "nextPage": 1,
+    "lastPageProcessed": 30,
+    "nextPage": 31,
     "maxPagesCap": 250,
     "completedCycles": 1,
-    "updatedAt": "2026-12-18T09:07:11.044Z"
+    "updatedAt": "2026-12-19T11:20:41.291Z"
   }
 }
