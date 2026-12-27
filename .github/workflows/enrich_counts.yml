@@ -1,0 +1,49 @@
+name: Enrich Discord Server Counts
+
+on:
+  workflow_dispatch:
+    inputs:
+      request_delay:
+        description: "Delay in seconds between invite API requests"
+        required: false
+        default: "0.35"
+      only_valid:
+        description: "Keep only valid/live invite links (true/false)"
+        required: false
+        default: "false"
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install --upgrade pip requests
+
+      - name: Run count enricher
+        run: |
+          EXTRA_FLAG=""
+          if [ "${{ github.event.inputs.only_valid }}" = "true" ]; then
+            EXTRA_FLAG="--only-valid"
+          fi
+          python enrich_counts.py \
+            --input discord_servers_cleaned.json \
+            --output discord_servers_final.json \
+            --delay "${{ github.event.inputs.request_delay }}" \
+            $EXTRA_FLAG
+
+      - name: Upload final JSON artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: discord-servers-final-json
+          path: discord_servers_final.json
+          retention-days: 30
