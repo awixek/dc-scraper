@@ -11,11 +11,19 @@ on:
         description: "Keep only valid/live invite links (true/false)"
         required: false
         default: "false"
+      start_index:
+        description: "Start row index (0-based, for chunking)"
+        required: false
+        default: "0"
+      end_index:
+        description: "End row index (empty = till end)"
+        required: false
+        default: ""
 
 jobs:
   enrich:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 300
 
     steps:
       - name: Checkout repository
@@ -31,17 +39,17 @@ jobs:
 
       - name: Run count enricher
         run: |
-          EXTRA_FLAG=""
-          if [ "${{ github.event.inputs.only_valid }}" = "true" ]; then
-            EXTRA_FLAG="--only-valid"
+          ARGS="--input discord_servers_cleaned.json --output discord_servers_final.json --delay ${{ github.event.inputs.request_delay }} --start ${{ github.event.inputs.start_index }}"
+          if [ -n "${{ github.event.inputs.end_index }}" ]; then
+            ARGS="$ARGS --end ${{ github.event.inputs.end_index }}"
           fi
-          python enrich_counts.py \
-            --input discord_servers_cleaned.json \
-            --output discord_servers_final.json \
-            --delay "${{ github.event.inputs.request_delay }}" \
-            $EXTRA_FLAG
+          if [ "${{ github.event.inputs.only_valid }}" = "true" ]; then
+            ARGS="$ARGS --only-valid"
+          fi
+          python enrich_counts.py $ARGS
 
-      - name: Upload final JSON artifact
+      - name: Upload final JSON artifact (even on timeout/cancel)
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: discord-servers-final-json
